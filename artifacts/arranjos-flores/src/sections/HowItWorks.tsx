@@ -1,47 +1,64 @@
-import { ShoppingCart, Mail, FolderOpen, Download, Lightbulb, TrendingUp } from 'lucide-react';
-
 export function HowItWorks() {
-  const steps = [
-    { icon: ShoppingCart, title: "COMPROU", desc: "Escolha o plano e finalize o pagamento pelo checkout seguro." },
-    { icon: Mail, title: "RECEBEU O ACESSO", desc: "Após a confirmação, você recebe um e-mail com o link." },
-    { icon: FolderOpen, title: "ABRIU O DRIVE", desc: "Acesse a pasta organizada no Google Drive com todos os materiais." },
-    { icon: Download, title: "BAIXOU OS MATERIAIS", desc: "Baixe os arquivos ou consulte diretamente pelo celular ou computador." },
-    { icon: Lightbulb, title: "APLICOU O CONTEÚDO", desc: "Escolha modelos, calcule preços e prepare suas ofertas." },
-    { icon: TrendingUp, title: "MONTOU E VENDEU", desc: "Coloque em prática e comece a buscar novos pedidos." },
+  const receive = [
+    "Finalize a compra pelo checkout seguro.",
+    "Aguarde a confirmação do pagamento.",
+    "Receba por e-mail o link do Google Drive.",
+    "Abra ou baixe os materiais pelo celular ou computador.",
+  ];
+
+  const apply = [
+    "Escolha os modelos que deseja oferecer.",
+    "Organize os custos e defina seus preços.",
+    "Crie opções econômica, clássica e premium.",
+    "Use mensagens prontas no atendimento.",
+    "Apresente seus arranjos pelo WhatsApp.",
+    "Registre e organize os pedidos recebidos.",
   ];
 
   return (
     <section className="py-12 bg-[#F8FAFC]">
       <div className="max-w-2xl mx-auto px-5">
 
-        <div className="text-center mb-5">
-          <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#1F2937] uppercase leading-tight mb-2.5">
-            COMO VOCÊ RECEBE E COMEÇA A UTILIZAR
-          </h2>
-          <p className="text-gray-500 text-sm">
-            O processo é simples, rápido e totalmente digital.
-          </p>
-        </div>
+        <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight text-center mb-6">
+          COMO VOCÊ RECEBE E COMEÇA A UTILIZAR
+        </h2>
 
-        <div className="space-y-4">
-          {steps.map((step, i) => {
-            const Icon = step.icon;
-            return (
-              <div key={i} className="bg-white rounded-[18px] p-5 border border-gray-100 shadow-sm flex items-center gap-4">
-                <div className="w-10 h-10 rounded-full bg-[#DCEEFF] flex items-center justify-center flex-shrink-0">
-                  <Icon size={18} className="text-[#0F4C81]" />
-                </div>
-                <div className="flex-1 min-w-0">
-                  <div className="flex items-center gap-2 mb-0.5">
-                    <span className="text-[#0F4C81] font-black text-xs uppercase">
-                      {i + 1}. {step.title}
-                    </span>
-                  </div>
-                  <p className="text-gray-500 text-xs leading-relaxed">{step.desc}</p>
-                </div>
-              </div>
-            );
-          })}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+          {/* Receive */}
+          <div className="bg-white rounded-[18px] p-5 border border-gray-100 shadow-sm">
+            <div className="inline-block bg-[#DCEEFF] text-[#125386] font-black text-xs uppercase px-3 py-1 rounded-full mb-4">
+              COMO VOCÊ RECEBE
+            </div>
+            <ol className="space-y-3">
+              {receive.map((item, i) => (
+                <li key={i} className="flex items-start gap-3">
+                  <span className="w-5 h-5 rounded-full bg-[#125386] text-white text-[10px] font-black flex items-center justify-center flex-shrink-0 mt-0.5">
+                    {i + 1}
+                  </span>
+                  <p className="text-gray-600 text-sm leading-snug">{item}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+
+          {/* Apply */}
+          <div className="bg-white rounded-[18px] p-5 border border-gray-100 shadow-sm">
+            <div className="inline-block bg-[#d1fae5] text-[#153D2C] font-black text-xs uppercase px-3 py-1 rounded-full mb-4">
+              COMO VOCÊ APLICA
+            </div>
+            <ol className="space-y-3">
+              {apply.map((item, i) => (
+                <li key={i} className="flex items-start gap-3">
+                  <span className="w-5 h-5 rounded-full bg-[#17B957] text-white text-[10px] font-black flex items-center justify-center flex-shrink-0 mt-0.5">
+                    {i + 1}
+                  </span>
+                  <p className="text-gray-600 text-sm leading-snug">{item}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+
         </div>
 
       </div>

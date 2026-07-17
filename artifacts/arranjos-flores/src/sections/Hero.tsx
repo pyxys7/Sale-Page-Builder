@@ -2,40 +2,51 @@ import { Check } from 'lucide-react';
 import { CheckoutButton } from '../components/CheckoutButton';
 
 export function Hero() {
-  return (
-    <section className="bg-[#0F4C81] text-white">
+  const scrollToPlans = (e: React.MouseEvent) => {
+    e.preventDefault();
+    document.getElementById('planos')?.scrollIntoView({ behavior: 'smooth' });
+  };
 
-      {/* 1. Red scarcity strip */}
-      <div className="bg-red-600 text-white text-center py-2 px-4 text-xs sm:text-sm font-black uppercase tracking-wide">
-        ⚡ OFERTA ESPECIAL DISPONÍVEL APENAS HOJE — 17/07/2026
+  return (
+    <section className="bg-[#125386] text-white pt-14">
+
+      {/* Red info bar */}
+      <div className="bg-[#E5252A] text-white text-center py-2 px-4 text-xs sm:text-sm font-black uppercase tracking-wide">
+        PACOTE DIGITAL PARA FLORISTAS — ACESSO PELO GOOGLE DRIVE
       </div>
 
       <div className="max-w-lg mx-auto px-5 pt-8 pb-10 flex flex-col items-center text-center">
 
-        {/* 2. Headline */}
-        <h1 className="font-montserrat font-black text-3xl sm:text-4xl leading-[1.12] uppercase mb-2.5">
-          <span className="text-[#F4C542]">80 ARRANJOS DE FLORES</span>{' '}
-          PARA CRIAR, ADAPTAR E{' '}
-          <span className="text-[#F4C542]">VENDER COM LUCRO</span>
+        {/* Label */}
+        <div className="inline-block bg-white/10 text-white/90 text-[11px] font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-4 border border-white/20">
+          PARA FLORISTAS INICIANTES E AUTÔNOMAS
+        </div>
+
+        {/* Headline */}
+        <h1 className="font-montserrat font-black text-3xl sm:text-4xl leading-[1.1] uppercase mb-4">
+          MONTE SEU{' '}
+          <span className="text-[#FFCA3A]">CATÁLOGO DE ARRANJOS</span>
+          , <span className="text-[#FFCA3A]">DEFINA SEUS PREÇOS</span>{' '}
+          E COMECE A{' '}
+          <span className="text-[#FFCA3A]">OFERECER PELO WHATSAPP</span>
         </h1>
 
-        {/* 3. Subheadline */}
-        <p className="text-blue-100 text-sm sm:text-base leading-relaxed mb-5">
-          Catálogo completo em PDF com modelos prontos para inspiração, ferramentas
-          de precificação e materiais para atender e vender — acesse agora pelo celular,
-          tablet ou computador.
+        {/* Subtitle */}
+        <p className="text-blue-100 text-sm sm:text-[15px] leading-relaxed mb-6">
+          Use 80 modelos como base para escolher seus produtos, organizar seus preços e
+          apresentar opções mais claras aos clientes — sem precisar criar tudo do zero.
         </p>
 
-        {/* 4. Mockup */}
-        <div className="relative w-full max-w-xs mb-5 flex items-end justify-center">
+        {/* Mockup */}
+        <div className="relative w-full max-w-xs mb-6 flex items-end justify-center">
           <img
             src="/assets/arranjos-41-80.png"
-            alt="Arranjos 41-80"
+            alt="Catálogo 41-80"
             className="absolute bottom-0 left-0 w-[38%] drop-shadow-2xl -rotate-6"
           />
           <img
             src="/assets/arranjos-1-40.png"
-            alt="Arranjos 1-40"
+            alt="Catálogo 1-40"
             className="relative z-10 w-[50%] drop-shadow-[0_20px_40px_rgba(0,0,0,0.5)]"
           />
           <img
@@ -45,46 +56,44 @@ export function Hero() {
           />
         </div>
 
-        {/* 5. Short text */}
-        <p className="text-[#F4C542] font-bold text-sm uppercase mb-4">
-          MODELOS E FERRAMENTAS PARA COMEÇAR A LUCRAR AINDA HOJE.
-        </p>
-
-        {/* 6. 3 bullets */}
+        {/* 3 benefits */}
         <ul className="w-full text-left space-y-3 mb-6">
           {[
-            "80 modelos de arranjos florais prontos em PDF",
-            "Planilha de precificação para calcular o preço certo",
-            "Pack WhatsApp com mensagens prontas para vender",
+            "80 modelos para escolher e adaptar",
+            "Ferramentas para organizar custos e preços",
+            "Mensagens prontas para apresentar suas opções",
           ].map((item, i) => (
             <li key={i} className="flex items-center gap-3">
-              <div className="w-5 h-5 rounded-full bg-[#16A34A] flex items-center justify-center flex-shrink-0">
+              <div className="w-5 h-5 rounded-full bg-[#17B957] flex items-center justify-center flex-shrink-0">
                 <Check size={11} className="text-white" strokeWidth={3.5} />
               </div>
-              <span className="text-blue-100 text-sm leading-snug">{item}</span>
+              <span className="text-blue-100 text-sm">{item}</span>
             </li>
           ))}
         </ul>
 
-        {/* 7. CTA Button */}
-        <div className="w-full flex flex-col items-center gap-3">
-          <CheckoutButton
-            plan="premium"
-            label="SIM! QUERO ACESSAR O PACOTE AGORA"
-            className="w-full h-14 bg-[#16A34A] text-white rounded-[14px] font-black text-base shadow-lg hover:bg-[#15803d] hover:-translate-y-0.5 transition-all uppercase tracking-wide"
-          />
+        {/* Primary CTA */}
+        <CheckoutButton
+          plan="premium"
+          label="QUERO MONTAR MEU CATÁLOGO AGORA"
+          className="w-full h-14 bg-[#17B957] text-white rounded-[14px] font-black text-sm sm:text-base shadow-lg hover:bg-[#13a04c] hover:-translate-y-0.5 transition-all uppercase tracking-wide mb-3"
+        />
 
-          {/* 8. Small text */}
-          <p className="text-blue-200 font-bold text-xs uppercase">
-            ACESSO IMEDIATO POR APENAS R$ 29,90
-          </p>
-          <p className="text-blue-300 text-xs">
-            Você recebe tudo na hora, direto no seu{' '}
-            <span className="text-green-400 font-bold">WhatsApp</span>{' '}
-            e no seu{' '}
-            <span className="text-red-300 font-bold">e-mail</span>
-          </p>
-        </div>
+        <p className="text-[#FFCA3A] font-black text-sm uppercase mb-1">
+          ACESSO DIGITAL POR R$ 29,90
+        </p>
+
+        <p className="text-blue-200 text-xs leading-relaxed mb-4">
+          Após a confirmação do pagamento, você recebe por e-mail o link de acesso ao Google Drive.
+        </p>
+
+        {/* Secondary link */}
+        <button
+          onClick={scrollToPlans}
+          className="text-blue-300 hover:text-white text-xs font-bold underline decoration-dashed transition-colors uppercase"
+        >
+          QUERO APENAS 40 MODELOS POR R$ 10,90
+        </button>
 
       </div>
     </section>

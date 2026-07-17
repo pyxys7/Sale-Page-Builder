@@ -238,3 +238,14 @@
     pointer-events: none;
   }
 }
+
+/* Auto-scroll carousel — moves right to left, seamless loop */
+@keyframes auto-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(calc(-100% / 3)); }
+}
+
+.animate-auto-scroll {
+  animation: auto-scroll 28s linear infinite;
+  will-change: transform;
+}

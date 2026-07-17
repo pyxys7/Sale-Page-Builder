@@ -1,0 +1,666 @@
+ATUALIZE A PÁGINA DE VENDAS EXISTENTE.
+
+NÃO RECRIE O PROJETO DO ZERO E NÃO ALTERE O QUE JÁ ESTÁ FUNCIONANDO.
+
+PRESERVE:
+
+- META PIXEL
+- UTMIFY
+- PROPAGAÇÃO DE UTMS
+- EVENTOS DE RASTREAMENTO
+- RESPONSIVIDADE
+- IMAGENS JÁ CONFIGURADAS
+- LINKS DOS CHECKOUTS
+- FAQ
+- GARANTIA
+- FUNCIONAMENTO DOS BOTÕES
+
+CHECKOUT PREMIUM:
+https://pay.wiapy.com/h2IR7kbJ4TAt
+
+CHECKOUT BÁSICO:
+https://pay.wiapy.com/1CNg5kQA2xji
+
+O OBJETIVO É DEIXAR A PÁGINA MAIS SIMPLES, DIRETA E FOCADA EM UMA PERSONA ESPECÍFICA:
+
+FLORISTA INICIANTE OU AUTÔNOMA QUE JÁ CONSEGUE MONTAR ARRANJOS, MAS AINDA NÃO POSSUI UM CATÁLOGO ORGANIZADO, NÃO SABE DEFINIR SEUS PREÇOS COM SEGURANÇA E VENDE DE FORMA IMPROVISADA PELO WHATSAPP OU INSTAGRAM.
+
+A PÁGINA NÃO DEVE VENDER APENAS “80 IMAGENS” OU “VÁRIOS PDFs”.
+
+ELA DEVE VENDER ESTA TRANSFORMAÇÃO:
+
+ESCOLHER MODELOS, ORGANIZAR PREÇOS E APRESENTAR ARRANJOS DE FORMA MAIS PROFISSIONAL PELO WHATSAPP.
+
+────────────────────────────────────
+1. ESTILO GERAL
+────────────────────────────────────
+
+DEIXE A PÁGINA:
+
+- SIMPLES
+- VISUAL
+- DIRETA
+- MOBILE FIRST
+- COM POUCO TEXTO POR BLOCO
+- COM TÍTULOS FORTES
+- COM BOTÕES GRANDES
+- COM MUITO ESPAÇAMENTO
+- SEM POLUIÇÃO VISUAL
+- SEM REPETIÇÃO DESNECESSÁRIA
+
+USE LETRAS MAIÚSCULAS APENAS EM:
+
+- TÍTULOS
+- ETIQUETAS
+- BOTÕES
+- PREÇOS
+- PEQUENOS DESTAQUES
+
+OS PARÁGRAFOS E DESCRIÇÕES DEVEM USAR ESCRITA NORMAL, PARA FACILITAR A LEITURA.
+
+PALETA PRINCIPAL:
+
+- AZUL-ESCURO: #125386
+- VERDE-ESCURO: #153D2C
+- VERDE CTA: #17B957
+- AMARELO: #FFCA3A
+- CREME: #FFF8E8
+- BRANCO: #FFFFFF
+- VERMELHO: #E5252A
+- TEXTO: #132238
+
+────────────────────────────────────
+2. REMOVA INFORMAÇÕES PROBLEMÁTICAS
+────────────────────────────────────
+
+REMOVA COMPLETAMENTE:
+
+“OFERTA ESPECIAL DISPONÍVEL APENAS HOJE — 17/07/2026”
+
+REMOVA:
+
+“COMEÇAR A LUCRAR AINDA HOJE”
+
+REMOVA:
+
+“VENDER COM LUCRO”
+
+REMOVA:
+
+“VOCÊ RECEBE TUDO NA HORA, DIRETO NO SEU WHATSAPP E NO SEU E-MAIL”
+
+NÃO USE:
+
+- DATA DINÂMICA
+- CONTAGEM REGRESSIVA
+- ESCASSEZ FALSA
+- VAGAS LIMITADAS FALSAS
+- PROMESSA DE LUCRO GARANTIDO
+
+USE COMO INFORMAÇÃO DE ENTREGA:
+
+“Após a confirmação do pagamento, você recebe por e-mail o link de acesso aos materiais no Google Drive.”
+
+────────────────────────────────────
+3. CABEÇALHO
+────────────────────────────────────
+
+DEIXE O CABEÇALHO SIMPLES.
+
+À ESQUERDA:
+
+80 ARRANJOS DE FLORES
+
+À DIREITA:
+
+BOTÃO:
+ACESSAR
+
+O BOTÃO DEVE ABRIR O CHECKOUT PREMIUM.
+
+NÃO ADICIONE UM MENU GRANDE COM MUITOS LINKS.
+
+────────────────────────────────────
+4. NOVO HERO
+────────────────────────────────────
+
+O HERO DEVE SEGUIR O ESTILO VISUAL DA REFERÊNCIA ENVIADA:
+
+- FUNDO AZUL-ESCURO
+- CONTEÚDO CENTRALIZADO
+- TÍTULO GRANDE EM BRANCO E AMARELO
+- MOCKUP GRANDE DO PRODUTO NO CENTRO
+- TEXTOS CURTOS
+- BENEFÍCIOS COM ÍCONES VERDES
+- BOTÃO VERDE GRANDE
+- DESIGN FORTE E FÁCIL DE ENTENDER PELO CELULAR
+- SEM EXCESSO DE ELEMENTOS
+- SEM LAYOUT CORPORATIVO GENÉRICO
+
+USE APENAS O ESTILO VISUAL DA REFERÊNCIA. NÃO COPIE A DATA OU A URGÊNCIA FALSA DA IMAGEM.
+
+NO TOPO DO HERO, CRIE UMA FAIXA VERMELHA COM O TEXTO VERDADEIRO:
+
+PACOTE DIGITAL PARA FLORISTAS — ACESSO PELO GOOGLE DRIVE
+
+ABAIXO, USE A ETIQUETA:
+
+PARA FLORISTAS INICIANTES E AUTÔNOMAS
+
+TÍTULO:
+
+MONTE SEU CATÁLOGO DE ARRANJOS, DEFINA SEUS PREÇOS E COMECE A OFERECER PELO WHATSAPP
+
+DESTAQUE EM AMARELO NAS EXPRESSÕES:
+
+CATÁLOGO DE ARRANJOS
+
+DEFINA SEUS PREÇOS
+
+OFERECER PELO WHATSAPP
+
+SUBTÍTULO:
+
+Use 80 modelos como base para escolher seus produtos, organizar seus preços e apresentar opções mais claras aos clientes — sem precisar criar tudo do zero.
+
+MOSTRE O MOCKUP PRINCIPAL DO PACOTE EM TAMANHO GRANDE E CENTRALIZADO.
+
+O MOCKUP DEVE APARECER DEPOIS DO TÍTULO E ANTES DOS BENEFÍCIOS.
+
+ABAIXO DO MOCKUP, MOSTRE TRÊS BENEFÍCIOS:
+
+✓ 80 modelos para escolher e adaptar
+
+✓ Ferramentas para organizar custos e preços
+
+✓ Mensagens prontas para apresentar suas opções
+
+BOTÃO PRINCIPAL:
+
+QUERO MONTAR MEU CATÁLOGO AGORA
+
+LINK:
+https://pay.wiapy.com/h2IR7kbJ4TAt
+
+ABAIXO DO BOTÃO:
+
+ACESSO DIGITAL POR R$ 29,90
+
+E DEPOIS:
+
+Após a confirmação do pagamento, você recebe por e-mail o link de acesso ao Google Drive.
+
+ADICIONE TAMBÉM UM LINK SECUNDÁRIO DISCRETO:
+
+QUERO APENAS 40 MODELOS POR R$ 10,90
+
+ESSE LINK DEVE ROLAR ATÉ A SEÇÃO DE PLANOS.
+
+────────────────────────────────────
+5. SEÇÃO DE IDENTIFICAÇÃO
+────────────────────────────────────
+
+REMOVA OS OITO PROBLEMAS ATUAIS.
+
+CRIE APENAS QUATRO CARDS.
+
+TÍTULO:
+
+VOCÊ SABE MONTAR ARRANJOS, MAS AINDA VENDE NO IMPROVISO?
+
+SUBTÍTULO:
+
+O problema nem sempre é falta de habilidade com flores. Muitas vezes, o que falta é transformar essa habilidade em produtos organizados, precificados e fáceis de apresentar.
+
+CARD 1:
+
+PRODUTOS DESORGANIZADOS
+
+Você tem várias referências salvas, mas não sabe quais modelos colocar no seu catálogo.
+
+CARD 2:
+
+PREÇO NO ACHISMO
+
+Você tem medo de cobrar caro ou descobre depois que trabalhou muito e ganhou pouco.
+
+CARD 3:
+
+CLIENTE INDECISO
+
+Você envia várias fotos pelo WhatsApp, o cliente fica confuso e a conversa não avança.
+
+CARD 4:
+
+DIVULGAÇÃO DE ÚLTIMA HORA
+
+As datas comemorativas chegam e você ainda não definiu modelos, preços e mensagens.
+
+DESIGN DOS CARDS:
+
+- FUNDO BRANCO
+- CANTOS ARREDONDADOS
+- ÍCONE GRANDE
+- TÍTULO FORTE
+- TEXTO CURTO
+- DUAS COLUNAS NO DESKTOP
+- UMA COLUNA NO CELULAR
+
+────────────────────────────────────
+6. NOVA OPORTUNIDADE
+────────────────────────────────────
+
+CRIE UMA SEÇÃO CURTA COM FUNDO CREME.
+
+TÍTULO:
+
+VOCÊ NÃO PRECISA INVENTAR UM ARRANJO NOVO PARA CADA CLIENTE
+
+TEXTO:
+
+O que você precisa é de uma seleção de modelos que possa repetir, adaptar e apresentar com preços claros.
+
+Com o pacote, você escolhe quais arranjos deseja oferecer, organiza os custos e utiliza mensagens prontas para apresentar opções de forma mais profissional.
+
+DESTAQUE:
+
+PARE DE ENVIAR FOTOS SOLTAS E COMECE A APRESENTAR PRODUTOS.
+
+────────────────────────────────────
+7. PROCESSO DO MODELO AO PEDIDO
+────────────────────────────────────
+
+CRIE UMA SEÇÃO SIMPLES COM QUATRO ETAPAS.
+
+TÍTULO:
+
+DO MODELO AO PEDIDO EM 4 ETAPAS
+
+ETAPA 1:
+
+ESCOLHA
+
+Selecione os modelos que combinam com o seu público e com os materiais disponíveis.
+
+ETAPA 2:
+
+PRECIFIQUE
+
+Organize os custos e defina quanto precisa cobrar antes de responder ao cliente.
+
+ETAPA 3:
+
+APRESENTE
+
+Mostre opções mais claras, como econômica, clássica e premium.
+
+ETAPA 4:
+
+VENDA
+
+Utilize mensagens prontas para conduzir o atendimento e buscar o fechamento.
+
+USE UMA LINHA VISUAL CONECTANDO AS ETAPAS NO DESKTOP.
+
+NO CELULAR, USE UMA LINHA DO TEMPO VERTICAL.
+
+────────────────────────────────────
+8. CARROSSEL “VEJA O QUE VAI RECEBER”
+────────────────────────────────────
+
+SUBSTITUA O TÍTULO:
+
+“VEJA TUDO O QUE VOCÊ RECEBE NO PACOTE PREMIUM”
+
+POR:
+
+VEJA O QUE VAI RECEBER
+
+ABAIXO DO TÍTULO, USE:
+
+Conheça algumas páginas e materiais que estarão disponíveis no seu acesso.
+
+REMOVA O CARROSSEL ATUAL DE CARDS DE PRODUTOS DESSA PARTE.
+
+CRIE UM CARROSSEL VISUAL DE IMAGENS QUE SE MOVIMENTE AUTOMATICAMENTE EM LOOP DA DIREITA PARA A ESQUERDA.
+
+USE EXATAMENTE ESTAS IMAGENS:
+
+IMAGEM 1:
+https://i.imgur.com/QFT7T3c.png
+
+IMAGEM 2:
+https://i.imgur.com/IpHhgKh.png
+
+IMAGEM 3:
+https://i.imgur.com/anN3xrS.png
+
+COMPORTAMENTO DO CARROSSEL:
+
+- MOVIMENTO CONTÍNUO
+- DA DIREITA PARA A ESQUERDA
+- VELOCIDADE SUAVE
+- ANIMAÇÃO LINEAR
+- LOOP INFINITO
+- SEM SETAS
+- SEM BOLINHAS
+- SEM BOTÕES
+- SEM TOUCH
+- SEM ARRASTAR
+- SEM SCROLL MANUAL
+- SEM BARRA DE ROLAGEM
+- NÃO PARAR AO PASSAR O MOUSE
+- NÃO DAR PULOS AO REINICIAR
+
+DUPLIQUE INTERNAMENTE A SEQUÊNCIA DE IMAGENS PARA CRIAR UM LOOP PERFEITO E SEM CORTES.
+
+USE CSS COM UMA FAIXA DUPLICADA E ANIMAÇÃO translateX.
+
+AS IMAGENS DEVEM:
+
+- TER CANTOS ARREDONDADOS
+- TER SOMBRA SUAVE
+- MANTER A PROPORÇÃO ORIGINAL
+- NÃO SER CORTADAS
+- NÃO SER DEFORMADAS
+- TER PEQUENO ESPAÇO ENTRE ELAS
+
+NO DESKTOP:
+
+- MOSTRAR APROXIMADAMENTE 2,5 IMAGENS AO MESMO TEMPO
+
+NO CELULAR:
+
+- MOSTRAR APROXIMADAMENTE 1,15 IMAGEM AO MESMO TEMPO
+
+RESPEITE prefers-reduced-motion. NESSE CASO, MOSTRE AS IMAGENS LADO A LADO SEM MOVIMENTO.
+
+────────────────────────────────────
+9. SEÇÃO DE MATERIAIS E BÔNUS
+────────────────────────────────────
+
+MANTENHA OS 80 MODELOS COMO PRODUTO PRINCIPAL.
+
+APRESENTE OS OUTROS SEIS MATERIAIS COMO BÔNUS.
+
+TÍTULO:
+
+ALÉM DOS 80 MODELOS, VOCÊ RECEBE FERRAMENTAS PARA ORGANIZAR E VENDER
+
+SUBTÍTULO:
+
+Cada material ajuda em uma etapa: montagem, precificação, atendimento ou planejamento.
+
+OS CARDS DOS BÔNUS DEVEM SEGUIR O ESTILO VISUAL DA REFERÊNCIA ENVIADA.
+
+CADA CARD DEVE TER:
+
+- FUNDO BRANCO
+- BORDA VERMELHA DE 2 PX
+- CANTOS BEM ARREDONDADOS
+- ETIQUETA VERMELHA CENTRALIZADA NO TOPO
+- IMAGEM CENTRALIZADA
+- TÍTULO EM AZUL-ESCURO
+- PEQUENA FRASE EM ITÁLICO ABAIXO DO TÍTULO
+- LISTA DE BENEFÍCIOS COM ÍCONES VERDES DE CHECK
+- CAIXA DE PREÇO CREME NO RODAPÉ DO CARD
+- PREÇO ANTIGO EM VERMELHO E RISCADO
+- SETA VERDE
+- PALAVRA “GRÁTIS” EM VERDE E NEGRITO
+
+ESTRUTURA VISUAL DO CARD:
+
+[BÔNUS 1]
+
+[IMAGEM]
+
+[TÍTULO]
+
+[PEQUENA DESCRIÇÃO EM ITÁLICO]
+
+✓ BENEFÍCIO 1
+
+✓ BENEFÍCIO 2
+
+✓ BENEFÍCIO 3
+
+[VALOR: PREÇO RISCADO → GRÁTIS]
+
+USE OS SEIS BÔNUS JÁ EXISTENTES:
+
+1. MANUAL DE MONTAGEM
+2. GUIA COMO LUCRAR MAIS
+3. PLANILHA DE PRECIFICAÇÃO
+4. PACK WHATSAPP
+5. CALENDÁRIO DE DATAS
+6. GUIA COMECE AQUI
+
+NÃO REPITA O TÍTULO DO MATERIAL DUAS VEZES NO MESMO CARD.
+
+GRADE:
+
+- 3 COLUNAS NO DESKTOP
+- 2 COLUNAS NO TABLET
+- 1 COLUNA NO CELULAR
+
+OS CARDS DEVEM TER A MESMA ALTURA.
+
+A CAIXA DE PREÇO DEVE FICAR SEMPRE ALINHADA NO FINAL DO CARD.
+
+PARA A PLANILHA, NÃO USE A EXPRESSÃO “FERRAMENTA AUTOMÁTICA” CASO O ARQUIVO NÃO REALIZE CÁLCULOS AUTOMATICAMENTE.
+
+USE:
+
+Ficha prática para registrar custos, calcular o preço de venda e analisar sua margem.
+
+────────────────────────────────────
+10. COMO APLICAR
+────────────────────────────────────
+
+SUBSTITUA A SEÇÃO ATUAL POR DUAS PARTES.
+
+TÍTULO:
+
+COMO VOCÊ RECEBE E COMEÇA A UTILIZAR
+
+PARTE 1:
+
+COMO VOCÊ RECEBE
+
+1. Finalize a compra pelo checkout seguro.
+
+2. Aguarde a confirmação do pagamento.
+
+3. Receba por e-mail o link do Google Drive.
+
+4. Abra ou baixe os materiais pelo celular ou computador.
+
+PARTE 2:
+
+COMO VOCÊ APLICA
+
+1. Escolha os modelos que deseja oferecer.
+
+2. Organize os custos e defina seus preços.
+
+3. Crie opções econômica, clássica e premium.
+
+4. Use mensagens prontas no atendimento.
+
+5. Apresente seus arranjos pelo WhatsApp.
+
+6. Registre e organize os pedidos recebidos.
+
+────────────────────────────────────
+11. PLANOS
+────────────────────────────────────
+
+TÍTULO:
+
+ESCOLHA COMO DESEJA COMEÇAR
+
+PLANO BÁSICO:
+
+NOME:
+CATÁLOGO INICIAL
+
+DESCRIÇÃO:
+
+Para quem quer apenas uma seleção de modelos para inspiração e adaptação.
+
+PREÇO:
+
+R$ 10,90
+
+MOSTRE SOMENTE:
+
+✓ 40 modelos de arranjos florais em PDF
+
+NÃO MOSTRE BENEFÍCIOS COM X.
+
+BOTÃO:
+
+QUERO 40 MODELOS
+
+LINK:
+https://pay.wiapy.com/1CNg5kQA2xji
+
+PLANO PREMIUM:
+
+SELO:
+
+MAIS ESCOLHIDO
+
+NOME:
+
+KIT CATÁLOGO VENDEDOR COMPLETO
+
+DESCRIÇÃO:
+
+Para quem quer escolher modelos, organizar preços e começar a apresentar seus arranjos pelo WhatsApp.
+
+PREÇO PRINCIPAL:
+
+R$ 29,90
+
+REMOVA “DE R$ 140,00”, POIS OS VALORES INDIVIDUAIS DOS BÔNUS NÃO CORRESPONDEM A ESSA SOMA.
+
+BENEFÍCIOS:
+
+✓ 80 modelos de arranjos florais
+
+✓ Manual de montagem
+
+✓ Guia Como Lucrar Mais
+
+✓ Material de precificação
+
+✓ Pack WhatsApp
+
+✓ Calendário de datas comerciais
+
+✓ Guia Comece Aqui
+
+✓ Acesso pelo Google Drive
+
+✓ Garantia de 7 dias
+
+BOTÃO:
+
+QUERO O KIT COMPLETO
+
+LINK:
+https://pay.wiapy.com/h2IR7kbJ4TAt
+
+DEIXE O CARD PREMIUM MAIOR E MAIS DESTACADO.
+
+────────────────────────────────────
+12. GARANTIA
+────────────────────────────────────
+
+MANTENHA A GARANTIA DE 7 DIAS.
+
+USE O TÍTULO:
+
+CONHEÇA OS MATERIAIS COM 7 DIAS DE GARANTIA
+
+TEXTO:
+
+Após a compra, você terá 7 dias corridos para acessar e analisar os materiais. Caso entenda que o produto não corresponde ao que foi apresentado, solicite o cancelamento dentro desse período pelo canal informado no e-mail da compra.
+
+NÃO USE:
+
+“SEM BUROCRACIA”
+
+“DEVOLVEMOS NA HORA”
+
+“SEM PERGUNTAS”
+
+────────────────────────────────────
+13. CTA FINAL
+────────────────────────────────────
+
+TÍTULO:
+
+PARE DE VENDER COM FOTOS E PREÇOS IMPROVISADOS
+
+TEXTO:
+
+Escolha seus modelos, organize os custos e apresente opções mais claras aos seus clientes pelo WhatsApp.
+
+BOTÃO PRINCIPAL:
+
+QUERO MONTAR MEU CATÁLOGO — R$ 29,90
+
+LINK:
+https://pay.wiapy.com/h2IR7kbJ4TAt
+
+LINK SECUNDÁRIO:
+
+QUERO APENAS 40 MODELOS — R$ 10,90
+
+LINK:
+https://pay.wiapy.com/1CNg5kQA2xji
+
+────────────────────────────────────
+14. RODAPÉ
+────────────────────────────────────
+
+REMOVA COMPLETAMENTE:
+
+“MADE WITH REPLITBUILD FOR FREE”
+
+MANTENHA:
+
+© 2026 80 ARRANJOS DE FLORES — EDIÇÃO PREMIUM. TODOS OS DIREITOS RESERVADOS.
+
+AVISO:
+
+Este produto não garante resultados financeiros. Os resultados dependem da aplicação, experiência, mercado, custos e dedicação individual.
+
+────────────────────────────────────
+15. TESTES FINAIS
+────────────────────────────────────
+
+ANTES DE FINALIZAR:
+
+- TESTE TODOS OS BOTÕES
+- CONFIRME O CHECKOUT PREMIUM
+- CONFIRME O CHECKOUT BÁSICO
+- CONFIRME A PROPAGAÇÃO DAS UTMS
+- CONFIRME O EVENTO INITIATECHECKOUT
+- CONFIRME O META PIXEL
+- TESTE O CARROSSEL AUTOMÁTICO
+- CONFIRME QUE O LOOP NÃO DÁ PULOS
+- CONFIRME QUE O CARROSSEL NÃO POSSUI TOUCH
+- TESTE EM 375 PX, 390 PX, 768 PX E 1440 PX
+- CORRIJA QUALQUER ROLAGEM HORIZONTAL
+- CONFIRME QUE OS TEXTOS NÃO FICAM CORTADOS
+- CONFIRME QUE AS IMAGENS NÃO FICAM DEFORMADAS
+- CONFIRME QUE NÃO EXISTEM TÍTULOS DUPLICADOS NOS CARDS
+- CONFIRME QUE NÃO EXISTE DATA OU URGÊNCIA FALSA
+- EXECUTE O BUILD E CORRIJA TODOS OS ERROS
+
+NÃO TERMINE APENAS EXPLICANDO O QUE FOI ALTERADO.
+
+APLIQUE AS ALTERAÇÕES DIRETAMENTE NA PÁGINA EXISTENTE, EXECUTE O PROJETO E DEIXE TUDO FUNCIONANDO NO PREVIEW.

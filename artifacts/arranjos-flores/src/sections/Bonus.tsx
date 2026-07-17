@@ -1,94 +1,140 @@
+import { Check } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+
 export function Bonus() {
   const bonuses = [
     {
       num: 1,
       title: "MANUAL DE MONTAGEM",
-      desc: "Passo a passo essencial para montar arranjos mais estruturados e bonitos, do preparo da espuma à finalização.",
+      tagline: "Do preparo ao acabamento, passo a passo.",
       image: "/assets/bonus-manual.png",
       oldPrice: "R$ 29",
+      benefits: [
+        "Sequência de montagem explicada",
+        "Tipos de materiais por arranjo",
+        "Técnicas básicas de acabamento",
+      ],
     },
     {
       num: 2,
       title: "GUIA COMO LUCRAR MAIS",
-      desc: "Estratégias para aumentar sua margem sem precisar aumentar o preço de tudo.",
+      tagline: "Estratégias práticas para aumentar sua margem.",
       image: "/assets/bonus-lucrar.png",
       oldPrice: "R$ 37",
+      benefits: [
+        "Como comprar flores com mais estratégia",
+        "Como aproveitar sobras de materiais",
+        "Como aumentar margem sem subir preço",
+      ],
     },
     {
       num: 3,
-      title: "PLANILHA DE PRECIFICAÇÃO",
-      desc: "Ferramenta automática: insira os custos e ela calcula o preço de venda ideal.",
+      title: "MATERIAL DE PRECIFICAÇÃO",
+      tagline: "Ficha prática para registrar custos e calcular preços.",
       image: "/assets/bonus-planilha.png",
       oldPrice: "R$ 47",
+      benefits: [
+        "Registre seus custos de forma organizada",
+        "Calcule o preço de venda com base na margem",
+        "Analise o resultado de cada tipo de arranjo",
+      ],
     },
     {
       num: 4,
       title: "PACK WHATSAPP",
-      desc: "Mensagens prontas para copiar e colar, responder orçamentos e fechar vendas.",
+      tagline: "Mensagens prontas para copiar e usar.",
       image: "/assets/bonus-whatsapp.jpeg",
       oldPrice: "R$ 19",
+      benefits: [
+        "Mensagens para apresentar orçamentos",
+        "Scripts para responder objeções",
+        "Textos para fechar pedidos",
+      ],
     },
     {
       num: 5,
       title: "CALENDÁRIO DE DATAS",
-      desc: "Planejamento anual com as principais datas comerciais para campanhas antecipadas.",
+      tagline: "Planeje campanhas antes das datas chegarem.",
       image: "/assets/bonus-calendario.png",
       oldPrice: "R$ 19",
+      benefits: [
+        "Datas comemorativas do ano",
+        "Espaço para planejar campanhas",
+        "Antecipação de momentos sazonais",
+      ],
     },
     {
       num: 6,
       title: "GUIA COMECE AQUI",
-      desc: "Mapa rápido para usar todos os materiais do pacote da melhor forma possível.",
+      tagline: "Por onde começar e como usar tudo do pacote.",
       image: "/assets/bonus-guia.jpeg",
       oldPrice: "R$ 9",
+      benefits: [
+        "Sequência de uso dos materiais",
+        "Por onde começar se for iniciante",
+        "Como montar sua seleção de modelos",
+      ],
     },
   ];
 
   return (
-    <section id="bonus" className="py-12 bg-white">
-      <div className="max-w-2xl mx-auto px-5">
+    <section id="bonus" className="py-12 bg-[#F8FAFC]">
+      <div className="max-w-4xl mx-auto px-5">
 
-        <div className="text-center mb-5">
-          <div className="inline-block bg-[#DCEEFF] text-[#0F4C81] font-black text-xs px-4 py-1.5 rounded-full uppercase tracking-wide mb-2.5">
-            BÔNUS EXCLUSIVOS
-          </div>
-          <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#1F2937] uppercase leading-tight mb-2.5">
-            ALÉM DOS 80 ARRANJOS, VOCÊ RECEBE 6 MATERIAIS EXCLUSIVOS
+        <div className="text-center mb-6">
+          <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight mb-2.5">
+            ALÉM DOS 80 MODELOS, VOCÊ RECEBE FERRAMENTAS PARA ORGANIZAR E VENDER
           </h2>
-          <p className="text-gray-500 text-sm leading-relaxed">
-            Ferramentas criadas para ajudar você a montar, precificar, divulgar e organizar
-            seu negócio floral — tudo de graça ao garantir o Plano Premium.
+          <p className="text-gray-500 text-sm">
+            Cada material ajuda em uma etapa: montagem, precificação, atendimento ou planejamento.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {bonuses.map((bonus) => (
             <div
               key={bonus.num}
-              className="bg-white rounded-[18px] p-5 border border-gray-100 shadow-sm flex gap-4 items-start hover:border-gray-200 transition-colors"
+              className="bg-white rounded-[18px] border-2 border-[#E5252A] flex flex-col overflow-hidden"
             >
-              <img
-                src={bonus.image}
-                alt={bonus.title}
-                className="w-16 h-16 object-contain flex-shrink-0 rounded-lg"
-                loading="lazy"
-              />
-              <div className="flex-1 min-w-0">
-                <div className="flex items-center gap-2 mb-1">
-                  <span className="bg-[#0F4C81] text-white text-[10px] font-black px-2 py-0.5 rounded-full uppercase">
-                    BÔNUS {bonus.num}
-                  </span>
-                </div>
-                <h3 className="font-black text-sm text-[#1F2937] uppercase leading-tight mb-1">
+              {/* Red label */}
+              <div className="bg-[#E5252A] text-white text-center text-xs font-black uppercase py-1.5 tracking-widest">
+                BÔNUS {bonus.num}
+              </div>
+
+              {/* Image */}
+              <div className="flex items-center justify-center pt-5 px-5 pb-3 h-36">
+                <img
+                  src={bonus.image}
+                  alt={bonus.title}
+                  className="max-h-full max-w-full object-contain drop-shadow-md"
+                  loading="lazy"
+                />
+              </div>
+
+              {/* Content */}
+              <div className="px-5 pb-0 flex-1 flex flex-col">
+                <h3 className="font-black text-sm text-[#125386] uppercase leading-tight mb-1 text-center">
                   {bonus.title}
                 </h3>
-                <p className="text-gray-500 text-xs leading-relaxed mb-2">
-                  {bonus.desc}
+                <p className="text-gray-500 text-xs italic text-center mb-3">
+                  {bonus.tagline}
                 </p>
-                <div className="flex items-center gap-2">
-                  <span className="text-gray-400 text-xs line-through">{bonus.oldPrice}</span>
-                  <span className="text-[#16A34A] font-black text-xs uppercase">GRÁTIS</span>
-                </div>
+
+                <ul className="space-y-1.5 flex-1">
+                  {bonus.benefits.map((b, i) => (
+                    <li key={i} className="flex items-start gap-2">
+                      <Check size={13} className="text-[#17B957] flex-shrink-0 mt-0.5" strokeWidth={3} />
+                      <span className="text-gray-600 text-xs leading-snug">{b}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Price box */}
+              <div className="m-4 mt-4 bg-[#FFF8E8] rounded-[10px] px-4 py-3 flex items-center justify-center gap-2">
+                <span className="text-[#E5252A] text-xs font-bold line-through">{bonus.oldPrice}</span>
+                <ArrowRight size={14} className="text-[#17B957]" />
+                <span className="text-[#17B957] font-black text-sm uppercase">GRÁTIS</span>
               </div>
             </div>
           ))}
