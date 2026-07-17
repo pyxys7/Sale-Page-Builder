@@ -31,11 +31,7 @@ export function Header() {
   ];
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-white/95 backdrop-blur-sm shadow-sm' : 'bg-white'}`}>
-      {/* Announcement bar — hidden on scroll */}
-      <div className={`bg-[#FFD700] text-[#0d2b1a] text-center py-1.5 px-4 text-[11px] sm:text-xs font-black uppercase tracking-wide transition-all duration-300 overflow-hidden ${isScrolled ? 'max-h-0 py-0 opacity-0' : 'max-h-10 opacity-100'}`}>
-        ⚡ OFERTA ESPECIAL DISPONÍVEL APENAS HOJE — 17/07/2026
-      </div>
+    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-white/95 backdrop-blur-sm shadow-sm py-3' : 'bg-white py-4'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           
@@ -61,7 +57,7 @@ export function Header() {
             <CheckoutButton 
               plan="premium" 
               label="QUERO ACESSAR" 
-              className="bg-brand-verde-principal text-brand-texto px-6 py-2.5 rounded-lg text-sm shadow-md hover:bg-[#15a862] hover:shadow-lg transition-all"
+              className="bg-[#16A34A] text-white px-6 py-2.5 rounded-[14px] text-sm font-bold shadow-sm hover:bg-[#15803d] transition-all"
             />
           </div>
 
@@ -69,7 +65,7 @@ export function Header() {
             <CheckoutButton 
               plan="premium" 
               label="ACESSAR" 
-              className="bg-brand-verde-principal text-brand-texto px-4 py-2 rounded-lg text-xs shadow-md"
+              className="bg-[#16A34A] text-white px-4 py-2 rounded-[10px] text-xs font-bold shadow-sm"
             />
             <button 
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}

@@ -69,7 +69,7 @@ export function FloatingCta() {
       <CheckoutButton 
         plan="premium" 
         label="QUERO O PACOTE PREMIUM — R$ 29,90" 
-        className="w-full bg-brand-verde-principal text-brand-texto py-4 rounded-xl shadow-lg border-2 border-[#15a862] text-sm tracking-wide"
+        className="w-full bg-[#16A34A] text-white h-14 rounded-[14px] font-black text-sm tracking-wide shadow-md hover:bg-[#15803d] transition-all"
       />
     </div>
   );

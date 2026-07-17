@@ -68,32 +68,31 @@ export function WhatYouGet() {
   ];
 
   return (
-    <section id="conteudo" className="py-20 bg-white">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div className="text-center max-w-4xl mx-auto mb-16">
-          <h2 className="font-montserrat font-black text-3xl sm:text-4xl text-brand-verde-escuro uppercase tracking-tight mb-6">
+    <section id="conteudo" className="py-12 bg-[#F8FAFC]">
+      <div className="max-w-2xl mx-auto px-5">
+
+        <div className="text-center mb-5">
+          <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#1F2937] uppercase leading-tight mb-2.5">
             VEJA TUDO O QUE VOCÊ RECEBE NO PACOTE PREMIUM
           </h2>
-          <p className="font-bold text-gray-600 text-lg uppercase leading-relaxed">
-            NÃO SÃO APENAS IMAGENS SOLTAS. É UM ECOSSISTEMA COMPLETO DE PRODUTOS DIGITAIS PARA FACILITAR CADA ETAPA DO SEU TRABALHO. ARRASTE PARA O LADO E CONFIRA CADA ITEM.
+          <p className="text-gray-500 text-sm leading-relaxed">
+            Não são apenas imagens soltas. É um ecossistema completo de produtos digitais
+            para facilitar cada etapa do seu trabalho. Arraste para o lado e confira cada item.
           </p>
         </div>
 
-        <div className="mb-12">
+        <div className="mb-5">
           <ProductCarousel items={items} />
         </div>
 
-        <div className="max-w-2xl mx-auto text-center">
-          <CheckoutButton 
-            plan="premium" 
-            label="QUERO RECEBER O PACOTE COMPLETO" 
-            className="w-full sm:w-auto px-8 h-16 bg-brand-verde-principal text-brand-texto text-lg rounded-xl shadow-lg border-2 border-[#15a862] hover:bg-[#15a862] hover:-translate-y-1 transition-all mx-auto"
-          />
-          <p className="mt-4 text-xs font-bold text-gray-400 uppercase">
-            ACESSO IMEDIATO APÓS A CONFIRMAÇÃO DO PAGAMENTO
-          </p>
-        </div>
+        <CheckoutButton
+          plan="premium"
+          label="QUERO RECEBER O PACOTE COMPLETO"
+          className="w-full h-14 bg-[#16A34A] text-white rounded-[14px] font-black text-sm hover:bg-[#15803d] hover:-translate-y-0.5 transition-all uppercase tracking-wide shadow-sm"
+        />
+        <p className="mt-3 text-center text-xs text-gray-400 uppercase font-medium">
+          ACESSO IMEDIATO APÓS A CONFIRMAÇÃO DO PAGAMENTO
+        </p>
 
       </div>
     </section>

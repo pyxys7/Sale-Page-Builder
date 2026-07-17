@@ -65,18 +65,20 @@ export function Faq() {
   ];
 
   return (
-    <section id="faq" className="py-24 bg-white">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="font-montserrat font-black text-3xl sm:text-4xl text-brand-verde-escuro uppercase tracking-tight mb-4">
+    <section id="faq" className="py-12 bg-white">
+      <div className="max-w-2xl mx-auto px-5">
+
+        <div className="text-center mb-5">
+          <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#1F2937] uppercase leading-tight mb-2.5">
             DÚVIDAS FREQUENTES
           </h2>
-          <p className="font-bold text-gray-500 text-sm sm:text-base uppercase">
-            RESPOSTAS RÁPIDAS PARA AS PRINCIPAIS PERGUNTAS SOBRE O PACOTE DIGITAL.
+          <p className="text-gray-500 text-sm">
+            Respostas rápidas para as principais perguntas sobre o pacote digital.
           </p>
         </div>
 
         <FaqAccordion items={faqs} />
+
       </div>
     </section>
   );

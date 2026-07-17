@@ -1,111 +1,95 @@
-import { Gift } from 'lucide-react';
-
 export function Bonus() {
   const bonuses = [
     {
       num: 1,
       title: "MANUAL DE MONTAGEM",
-      desc: "GUIA PRÁTICO COM O PASSO A PASSO ESSENCIAL PARA MONTAR ARRANJOS MAIS ESTRUTURADOS E BONITOS, DO PREPARO DA ESPUMA À FINALIZAÇÃO.",
+      desc: "Passo a passo essencial para montar arranjos mais estruturados e bonitos, do preparo da espuma à finalização.",
       image: "/assets/bonus-manual.png",
-      oldPrice: "DE R$ 29"
+      oldPrice: "R$ 29",
     },
     {
       num: 2,
       title: "GUIA COMO LUCRAR MAIS",
-      desc: "ESTRATÉGIAS DIRETAS PARA AUMENTAR A MARGEM DE LUCRO SEM PRECISAR AUMENTAR O PREÇO DE TUDO, APRENDENDO A COMPRAR MELHOR E APROVEITAR MATERIAIS.",
+      desc: "Estratégias para aumentar sua margem sem precisar aumentar o preço de tudo.",
       image: "/assets/bonus-lucrar.png",
-      oldPrice: "DE R$ 37"
+      oldPrice: "R$ 37",
     },
     {
       num: 3,
       title: "PLANILHA DE PRECIFICAÇÃO",
-      desc: "FERRAMENTA AUTOMÁTICA ONDE VOCÊ INSERE OS CUSTOS E ELA CALCULA O PREÇO DE VENDA IDEAL PARA GARANTIR SEU LUCRO. FÁCIL DE USAR.",
+      desc: "Ferramenta automática: insira os custos e ela calcula o preço de venda ideal.",
       image: "/assets/bonus-planilha.png",
-      oldPrice: "DE R$ 47"
+      oldPrice: "R$ 47",
     },
     {
       num: 4,
       title: "PACK WHATSAPP",
-      desc: "SCRIPTS E MENSAGENS PRONTAS PARA VOCÊ COPIAR E COLAR. RESPONDA ORÇAMENTOS COM CONFIANÇA E QUEBRE AS OBJEÇÕES DOS CLIENTES.",
+      desc: "Mensagens prontas para copiar e colar, responder orçamentos e fechar vendas.",
       image: "/assets/bonus-whatsapp.jpeg",
-      oldPrice: "DE R$ 19"
+      oldPrice: "R$ 19",
     },
     {
       num: 5,
       title: "CALENDÁRIO DE DATAS",
-      desc: "PLANEJAMENTO ANUAL COM AS PRINCIPAIS DATAS COMERCIAIS PARA VOCÊ PREPARAR CAMPANHAS ANTECIPADAS E NÃO PERDER OPORTUNIDADES.",
+      desc: "Planejamento anual com as principais datas comerciais para campanhas antecipadas.",
       image: "/assets/bonus-calendario.png",
-      oldPrice: "DE R$ 19"
+      oldPrice: "R$ 19",
     },
     {
       num: 6,
       title: "GUIA COMECE AQUI",
-      desc: "UM MAPA RÁPIDO E DIRETO PARA VOCÊ ENTENDER COMO UTILIZAR TODOS OS MATERIAIS DO PACOTE DA MELHOR FORMA, SEM SE SENTIR PERDIDA.",
+      desc: "Mapa rápido para usar todos os materiais do pacote da melhor forma possível.",
       image: "/assets/bonus-guia.jpeg",
-      oldPrice: "DE R$ 9"
-    }
+      oldPrice: "R$ 9",
+    },
   ];
 
   return (
-    <section id="bonus" className="py-24 bg-brand-verde-escuro relative">
-      {/* Texture overlay */}
-      <div className="absolute inset-0 opacity-[0.03] bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] pointer-events-none"></div>
+    <section id="bonus" className="py-12 bg-white">
+      <div className="max-w-2xl mx-auto px-5">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
-        <div className="text-center max-w-4xl mx-auto mb-16">
-          <div className="inline-flex items-center justify-center gap-2 bg-brand-dourado/20 text-brand-dourado border border-brand-dourado/30 px-4 py-1.5 rounded-full uppercase font-bold text-sm tracking-widest mb-6">
-            <Gift size={16} /> BÔNUS EXCLUSIVOS
+        <div className="text-center mb-5">
+          <div className="inline-block bg-[#DCEEFF] text-[#0F4C81] font-black text-xs px-4 py-1.5 rounded-full uppercase tracking-wide mb-2.5">
+            BÔNUS EXCLUSIVOS
           </div>
-          <h2 className="font-montserrat font-black text-3xl sm:text-4xl lg:text-5xl text-white uppercase tracking-tight mb-6">
+          <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#1F2937] uppercase leading-tight mb-2.5">
             ALÉM DOS 80 ARRANJOS, VOCÊ RECEBE 6 MATERIAIS EXCLUSIVOS
           </h2>
-          <p className="font-bold text-brand-verde-claro/80 text-lg uppercase leading-relaxed max-w-3xl mx-auto">
-            FERRAMENTAS CRIADAS PARA AJUDAR VOCÊ A MONTAR, PRECIFICAR, DIVULGAR E ORGANIZAR SEU NEGÓCIO FLORAL. TUDO ISSO DE GRAÇA AO GARANTIR O PLANO PREMIUM.
+          <p className="text-gray-500 text-sm leading-relaxed">
+            Ferramentas criadas para ajudar você a montar, precificar, divulgar e organizar
+            seu negócio floral — tudo de graça ao garantir o Plano Premium.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {bonuses.map((bonus) => (
-            <div key={bonus.num} className="bg-[#112F22] rounded-2xl border border-white/10 overflow-hidden flex flex-col hover:border-brand-verde-principal/50 transition-colors group">
-              
-              <div className="h-48 relative bg-black/20 flex items-center justify-center p-6">
-                <div className="absolute top-4 left-4 z-10">
-                  <span className="bg-brand-verde-principal text-brand-texto font-black text-xs px-3 py-1 rounded uppercase tracking-wider">
+            <div
+              key={bonus.num}
+              className="bg-white rounded-[18px] p-5 border border-gray-100 shadow-sm flex gap-4 items-start hover:border-gray-200 transition-colors"
+            >
+              <img
+                src={bonus.image}
+                alt={bonus.title}
+                className="w-16 h-16 object-contain flex-shrink-0 rounded-lg"
+                loading="lazy"
+              />
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="bg-[#0F4C81] text-white text-[10px] font-black px-2 py-0.5 rounded-full uppercase">
                     BÔNUS {bonus.num}
                   </span>
                 </div>
-                <img 
-                  src={bonus.image} 
-                  alt={bonus.title} 
-                  className="h-full object-contain filter drop-shadow-2xl group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-              </div>
-
-              <div className="p-6 sm:p-8 flex flex-col flex-1">
-                <h3 className="font-black text-xl text-white uppercase mb-3 leading-tight">
+                <h3 className="font-black text-sm text-[#1F2937] uppercase leading-tight mb-1">
                   {bonus.title}
                 </h3>
-                <p className="font-semibold text-gray-400 text-sm uppercase mb-6 flex-1">
+                <p className="text-gray-500 text-xs leading-relaxed mb-2">
                   {bonus.desc}
                 </p>
-                
-                <div className="mt-auto pt-4 border-t border-white/10">
-                  <div className="flex items-center justify-between mb-3">
-                    <span className="text-red-400/80 font-bold line-through text-sm">
-                      {bonus.oldPrice}
-                    </span>
-                    <span className="text-brand-verde-principal font-black text-lg">
-                      HOJE GRÁTIS
-                    </span>
-                  </div>
-                  <div className="w-full text-center bg-white/5 text-white/60 font-bold text-[10px] py-1.5 rounded uppercase tracking-widest border border-white/5">
-                    INCLUÍDO NO PLANO PREMIUM
-                  </div>
+                <div className="flex items-center gap-2">
+                  <span className="text-gray-400 text-xs line-through">{bonus.oldPrice}</span>
+                  <span className="text-[#16A34A] font-black text-xs uppercase">GRÁTIS</span>
                 </div>
               </div>
-
             </div>
           ))}
         </div>
