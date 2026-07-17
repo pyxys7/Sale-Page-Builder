@@ -10,11 +10,6 @@ export function Hero() {
   return (
     <section className="bg-[#125386] text-white pt-14">
 
-      {/* Red info bar */}
-      <div className="bg-[#E5252A] text-white text-center py-2 px-4 text-xs sm:text-sm font-black uppercase tracking-wide">
-        PACOTE DIGITAL PARA FLORISTAS — ACESSO PELO GOOGLE DRIVE
-      </div>
-
       <div className="max-w-lg mx-auto px-5 pt-8 pb-10 flex flex-col items-center text-center">
 
         {/* Label */}
