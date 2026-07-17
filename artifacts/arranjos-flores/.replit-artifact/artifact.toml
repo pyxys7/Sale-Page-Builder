@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "80 Arranjos de Flores — Edição Premium"
+version = "1.0.0"
+id = "artifacts/arranjos-flores"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24825
+
+[services.development]
+run = "pnpm --filter @workspace/arranjos-flores run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/arranjos-flores", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/arranjos-flores/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24825"
+BASE_PATH = "/"
