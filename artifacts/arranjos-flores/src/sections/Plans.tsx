@@ -93,6 +93,16 @@ export function Plans() {
               Para quem quer apenas uma seleção de modelos para inspiração e adaptação.
             </p>
 
+            {/* Basic mockup image */}
+            <div className="flex justify-center mb-4">
+              <img
+                src="/assets/basic-mockup.jpeg"
+                alt="Catálogo inicial"
+                className="w-full max-w-[260px] rounded-[12px] object-contain drop-shadow-md"
+                loading="lazy"
+              />
+            </div>
+
             <div className="text-center mb-4">
               <div className="font-montserrat font-black text-3xl text-gray-600">
                 R$ {siteConfig.prices.basic.toFixed(2).replace('.', ',')}

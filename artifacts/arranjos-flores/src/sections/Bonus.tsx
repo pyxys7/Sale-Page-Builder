@@ -1,6 +1,24 @@
 import { Check } from 'lucide-react';
 import { ArrowRight } from 'lucide-react';
 
+const borderColors = [
+  '#E5252A', // 1 - vermelho
+  '#125386', // 2 - azul
+  '#17B957', // 3 - verde
+  '#F59E0B', // 4 - âmbar
+  '#8B5CF6', // 5 - roxo
+  '#0891B2', // 6 - teal
+];
+
+const labelBgColors = [
+  '#E5252A',
+  '#125386',
+  '#17B957',
+  '#F59E0B',
+  '#8B5CF6',
+  '#0891B2',
+];
+
 export function Bonus() {
   const bonuses = [
     {
@@ -83,7 +101,7 @@ export function Bonus() {
 
         <div className="text-center mb-6">
           <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight mb-2.5">
-            ALÉM DOS 80 MODELOS, VOCÊ RECEBE FERRAMENTAS PARA ORGANIZAR E VENDER
+            LEVE JUNTO:
           </h2>
           <p className="text-gray-500 text-sm">
             Cada material ajuda em uma etapa: montagem, precificação, atendimento ou planejamento.
@@ -91,13 +109,17 @@ export function Bonus() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {bonuses.map((bonus) => (
+          {bonuses.map((bonus, idx) => (
             <div
               key={bonus.num}
-              className="bg-white rounded-[18px] border-2 border-[#E5252A] flex flex-col overflow-hidden"
+              className="bg-white rounded-[18px] flex flex-col overflow-hidden"
+              style={{ border: `2px solid ${borderColors[idx]}` }}
             >
-              {/* Red label */}
-              <div className="bg-[#E5252A] text-white text-center text-xs font-black uppercase py-1.5 tracking-widest">
+              {/* Colored label */}
+              <div
+                className="text-white text-center text-xs font-black uppercase py-1.5 tracking-widest"
+                style={{ backgroundColor: labelBgColors[idx] }}
+              >
                 BÔNUS {bonus.num}
               </div>
 

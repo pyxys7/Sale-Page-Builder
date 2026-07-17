@@ -1,4 +1,3 @@
-import { ShieldCheck } from 'lucide-react';
 import { CheckoutButton } from '../components/CheckoutButton';
 
 export function Guarantee() {
@@ -9,13 +8,13 @@ export function Guarantee() {
         <div className="bg-white rounded-[18px] border border-gray-100 shadow-sm p-6">
           <div className="flex flex-col sm:flex-row items-center gap-6">
 
-            {/* Badge */}
+            {/* Badge image */}
             <div className="flex-shrink-0">
-              <div className="w-28 h-28 rounded-full bg-[#17B957] flex flex-col items-center justify-center text-white shadow-md">
-                <ShieldCheck size={34} className="mb-1" />
-                <span className="font-montserrat font-black text-xl leading-none">7 DIAS</span>
-                <span className="font-bold text-[9px] uppercase tracking-wide mt-0.5">DE GARANTIA</span>
-              </div>
+              <img
+                src="/assets/guarantee-badge.png"
+                alt="Garantia de 7 dias"
+                className="w-28 h-28 object-contain drop-shadow-md"
+              />
             </div>
 
             {/* Content */}
