@@ -1,26 +1,26 @@
-import { Search, Calculator, Presentation, ShoppingBag } from 'lucide-react';
+import { ListChecks, Calculator, FolderOpen, Send } from 'lucide-react';
 
 export function ProcessSteps() {
   const steps = [
     {
-      icon: Search,
-      label: "ESCOLHA",
-      desc: "Selecione os modelos que combinam com o seu público e com os materiais disponíveis.",
+      icon: ListChecks,
+      label: "SELECIONE",
+      desc: "Escolha entre os 80 modelos quais arranjos farão parte do seu catálogo.",
     },
     {
       icon: Calculator,
       label: "PRECIFIQUE",
-      desc: "Organize os custos e defina quanto precisa cobrar antes de responder ao cliente.",
+      desc: "Organize os custos e defina preços para opções econômica, clássica e premium.",
     },
     {
-      icon: Presentation,
-      label: "APRESENTE",
-      desc: "Mostre opções mais claras, como econômica, clássica e premium.",
+      icon: FolderOpen,
+      label: "ORGANIZE",
+      desc: "Transforme referências soltas em uma seleção clara de produtos para apresentar aos clientes.",
     },
     {
-      icon: ShoppingBag,
-      label: "VENDA",
-      desc: "Utilize mensagens prontas para conduzir o atendimento e buscar o fechamento.",
+      icon: Send,
+      label: "OFEREÇA",
+      desc: "Use as mensagens prontas para enviar suas opções pelo WhatsApp e conduzir o atendimento.",
     },
   ];
 
@@ -36,7 +36,6 @@ export function ProcessSteps() {
 
         {/* Desktop: horizontal with connector line */}
         <div className="hidden sm:grid grid-cols-4 gap-0 relative">
-          {/* Connector line */}
           <div className="absolute top-[28px] left-[12.5%] right-[12.5%] h-0.5 bg-gray-200 z-0" />
 
           {steps.map((step, i) => {
@@ -55,7 +54,6 @@ export function ProcessSteps() {
 
         {/* Mobile: vertical timeline */}
         <div className="sm:hidden space-y-0 relative">
-          {/* Vertical line */}
           <div className="absolute left-6 top-7 bottom-7 w-0.5 bg-gray-200 z-0" />
 
           {steps.map((step, i) => {

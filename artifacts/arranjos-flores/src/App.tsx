@@ -5,7 +5,6 @@ import { Solution } from './sections/Solution';
 import { ProcessSteps } from './sections/ProcessSteps';
 import { WhatYouGet } from './sections/WhatYouGet';
 import { Bonus } from './sections/Bonus';
-import { HowItWorks } from './sections/HowItWorks';
 import { Plans } from './sections/Plans';
 import { Guarantee } from './sections/Guarantee';
 import { Faq } from './sections/Faq';
@@ -33,7 +32,6 @@ function App() {
         <ProcessSteps />
         <WhatYouGet />
         <Bonus />
-        <HowItWorks />
         <Plans />
         <Guarantee />
         <Faq />

@@ -27,7 +27,7 @@ export function Plans() {
 
         <div className="flex flex-col gap-4">
 
-          {/* PREMIUM — first and bigger */}
+          {/* PREMIUM */}
           <div className="bg-white rounded-[18px] border-2 border-[#17B957] shadow-md relative">
             <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#17B957] text-white font-black text-xs py-1 px-5 rounded-full flex items-center gap-1.5 whitespace-nowrap">
               <Star size={10} fill="currentColor" /> MAIS ESCOLHIDO <Star size={10} fill="currentColor" />
@@ -41,13 +41,18 @@ export function Plans() {
                 Para quem quer escolher modelos, organizar preços e começar a apresentar seus arranjos pelo WhatsApp.
               </p>
 
-              <div className="text-center mb-5">
-                <div className="font-montserrat font-black text-4xl text-[#132238]">
-                  R$ {siteConfig.prices.premium.toFixed(2).replace('.', ',')}
-                </div>
+              {/* Mockup image */}
+              <div className="flex justify-center mb-5">
+                <img
+                  src="/assets/mockup-preview.png"
+                  alt="Conteúdo do kit completo"
+                  className="w-full max-w-sm rounded-[12px] object-contain drop-shadow-md"
+                  loading="lazy"
+                />
               </div>
 
-              <ul className="space-y-2.5 mb-5">
+              {/* Bullet points */}
+              <ul className="space-y-2.5 mb-6">
                 {premiumItems.map((item, i) => (
                   <li key={i} className="flex items-center gap-2.5">
                     <div className="w-4 h-4 rounded-full bg-[#17B957] flex items-center justify-center flex-shrink-0">
@@ -57,6 +62,16 @@ export function Plans() {
                   </li>
                 ))}
               </ul>
+
+              {/* Price above button */}
+              <div className="text-center mb-4">
+                <div className="flex items-center justify-center gap-3 flex-wrap">
+                  <span className="text-[#E5252A] font-bold text-base line-through">de R$ 140,00</span>
+                  <span className="bg-[#d1fae5] text-[#15803d] font-black text-xl px-3 py-1 rounded-[8px]">
+                    por apenas R$ {siteConfig.prices.premium.toFixed(2).replace('.', ',')}
+                  </span>
+                </div>
+              </div>
 
               <CheckoutButton
                 plan="premium"
