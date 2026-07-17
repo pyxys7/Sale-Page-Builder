@@ -1,4 +1,3 @@
-import { Header } from './sections/Header';
 import { Hero } from './sections/Hero';
 import { Problems } from './sections/Problems';
 import { Solution } from './sections/Solution';
@@ -23,8 +22,6 @@ function App() {
 
   return (
     <div className="min-h-[100dvh] flex flex-col font-sans overflow-x-hidden">
-      <Header />
-
       <main className="flex-1">
         <Hero />
         <Problems />

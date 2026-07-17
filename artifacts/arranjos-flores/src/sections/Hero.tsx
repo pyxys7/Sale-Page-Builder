@@ -8,7 +8,7 @@ export function Hero() {
   };
 
   return (
-    <section className="bg-[#125386] text-white pt-14">
+    <section className="bg-[#125386] text-white">
 
       <div className="max-w-lg mx-auto px-5 pt-8 pb-10 flex flex-col items-center text-center">
 
