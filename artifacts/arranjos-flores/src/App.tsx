@@ -10,31 +10,22 @@ import { Faq } from './sections/Faq';
 import { FinalCta } from './sections/FinalCta';
 import { Footer } from './sections/Footer';
 import { FloatingCta } from './components/FloatingCta';
-import { useMetaPixel } from './hooks/useMetaPixel';
-import { useEffect } from 'react';
 
 function App() {
-  useMetaPixel();
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
-
   return (
-    <div className="min-h-[100dvh] flex flex-col font-sans overflow-x-hidden">
-      <main className="flex-1">
+    <div style={{ minHeight: '100dvh', display: 'flex', flexDirection: 'column', overflowX: 'hidden' }}>
+      <main style={{ flex: 1 }}>
         <Hero />
         <Problems />
+        <WhatYouGet />
         <Solution />
         <ProcessSteps />
-        <WhatYouGet />
         <Bonus />
         <Plans />
         <Guarantee />
         <Faq />
         <FinalCta />
       </main>
-
       <Footer />
       <FloatingCta />
     </div>

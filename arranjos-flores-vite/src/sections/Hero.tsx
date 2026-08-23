@@ -75,7 +75,7 @@ export function Hero() {
           onClick={scrollToPlans}
           className="text-green-400 hover:text-white text-xs font-bold underline decoration-dashed transition-colors uppercase"
         >
-          QUERO APENAS 40 MODELOS POR R$ 10,90
+          QUERO 80 MODELOS POR R$ 10,90
         </button>
 
       </div>

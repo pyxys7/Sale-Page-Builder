@@ -5,19 +5,14 @@ export function WhatYouGet() {
   return (
     <section id="conteudo" className="py-12 bg-white">
       <div className="max-w-2xl mx-auto px-5">
-
-        <div className="text-center mb-6">
-          <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight mb-2.5">
-            VEJA O QUE VAI RECEBER
-          </h2>
-          <p className="text-gray-500 text-sm leading-relaxed">
-            Conheça algumas páginas e materiais que estarão disponíveis no seu acesso.
-          </p>
-        </div>
-
+        <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight text-center mb-2.5">
+          VEJA O QUE VAI RECEBER
+        </h2>
+        <p className="text-gray-500 text-sm leading-relaxed text-center mb-6">
+          80 modelos de arranjos + materiais para montar, precificar e vender seus produtos com mais organização,
+        </p>
       </div>
 
-      {/* Full-width carousel — no px constraint */}
       <div className="mb-8">
         <AutoCarousel />
       </div>

@@ -44,7 +44,7 @@ export function FloatingCta() {
     <div className="fixed bottom-0 left-0 right-0 z-50 p-4 bg-white/90 backdrop-blur-md border-t border-gray-200 shadow-lg md:hidden">
       <CheckoutButton
         plan="premium"
-        label="QUERO MONTAR MEU CATÁLOGO — R$ 29,90"
+         label="QUERO AGORA"
         className="w-full bg-[#17B957] text-white h-14 rounded-[14px] font-black text-sm tracking-wide shadow-md hover:bg-[#13a04c] transition-all"
       />
     </div>
