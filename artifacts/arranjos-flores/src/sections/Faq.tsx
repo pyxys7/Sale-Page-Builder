@@ -20,12 +20,12 @@ export function Faq() {
     <section id="faq" className="py-12 bg-white">
       <div className="max-w-2xl mx-auto px-5">
         <div className="text-center mb-5">
-          <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight mb-2.5">
+          <h2 data-reveal className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight mb-2.5">
             DÚVIDAS FREQUENTES
           </h2>
-          <p className="text-gray-500 text-sm">Respostas rápidas para as principais perguntas sobre o pacote digital.</p>
+          <p data-reveal className="text-gray-500 text-sm" style={{ '--reveal-delay': '90ms' } as React.CSSProperties}>Respostas rápidas para as principais perguntas sobre o pacote digital.</p>
         </div>
-        <FaqAccordion items={faqs} />
+        <div data-reveal="image" style={{ '--reveal-delay': '140ms' } as React.CSSProperties}><FaqAccordion items={faqs} /></div>
       </div>
     </section>
   );

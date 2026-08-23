@@ -27,7 +27,7 @@ export function ProcessSteps() {
   return (
     <section className="py-12 bg-white">
       <div className="max-w-2xl mx-auto px-5">
-        <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight text-center mb-8">
+        <h2 data-reveal className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight text-center mb-8">
           DO MODELO AO PEDIDO EM 4 ETAPAS
         </h2>
 
@@ -35,7 +35,7 @@ export function ProcessSteps() {
         <div className="hidden sm:grid grid-cols-4 gap-0 relative">
           <div className="absolute top-[28px] left-[12.5%] right-[12.5%] h-0.5 bg-gray-200 z-0" />
           {steps.map(({ Icon, label, desc }, i) => (
-            <div key={i} className="flex flex-col items-center text-center px-3 relative z-10">
+            <div key={i} data-reveal="card" className="flex flex-col items-center text-center px-3 relative z-10">
               <div className="w-14 h-14 rounded-full bg-[#125386] flex items-center justify-center mb-3 border-4 border-white shadow-md">
                 <Icon size={22} className="text-white" />
               </div>
@@ -49,7 +49,7 @@ export function ProcessSteps() {
         <div className="sm:hidden space-y-0 relative">
           <div className="absolute left-6 top-7 bottom-7 w-0.5 bg-gray-200 z-0" />
           {steps.map(({ Icon, label, desc }, i) => (
-            <div key={i} className="flex items-start gap-4 pb-6 relative z-10">
+            <div key={i} data-reveal="card" className="flex items-start gap-4 pb-6 relative z-10">
               <div className="w-12 h-12 rounded-full bg-[#125386] flex items-center justify-center flex-shrink-0 border-4 border-white shadow-md">
                 <Icon size={18} className="text-white" />
               </div>

@@ -24,17 +24,17 @@ export function Hero() {
 
       <div className="max-w-lg mx-auto px-5 pt-8 pb-10 flex flex-col items-center text-center">
 
-        <h1 className="font-montserrat font-black text-2xl sm:text-3xl leading-[1.1] uppercase mb-3 max-w-md">
+        <h1 data-reveal className="font-montserrat font-black text-2xl sm:text-3xl leading-[1.1] uppercase mb-3 max-w-md">
           <span className="text-[#FFCA3A]">80 MODELOS</span> PARA VOCÊ
           MONTAR SEU CATÁLOGO DE ARRANJOS
         </h1>
 
-        <p className="text-green-200 text-sm sm:text-[15px] leading-relaxed mb-5 max-w-md">
+        <p data-reveal className="text-green-200 text-sm sm:text-[15px] leading-relaxed mb-5 max-w-md" style={{ '--reveal-delay': '90ms' } as React.CSSProperties}>
           Escolha seus modelos, organize os preços e use mensagens prontas para apresentar
           seus arranjos pelo WhatsApp.
         </p>
 
-        <div className="relative w-full max-w-xs mb-6">
+        <div data-reveal="image" className="relative w-full max-w-xs mb-6" style={{ '--reveal-delay': '140ms' } as React.CSSProperties}>
           <img
             src="/assets/mockup-preview-new.png"
             alt="Conteúdo do pacote completo"
@@ -42,7 +42,7 @@ export function Hero() {
           />
         </div>
 
-        <ul className="w-full text-left space-y-3 mb-6">
+        <ul data-reveal className="w-full text-left space-y-3 mb-6" style={{ '--reveal-delay': '200ms' } as React.CSSProperties}>
           {[
             "80 modelos para escolher e adaptar",
             "Ferramentas para organizar custos e preços",
@@ -57,8 +57,9 @@ export function Hero() {
           ))}
         </ul>
 
-        <button
+        <button data-reveal="image"
           onClick={scrollToPlans}
+          style={{ '--reveal-delay': '260ms' } as React.CSSProperties}
           className="w-full h-14 bg-[#17B957] text-white rounded-[14px] font-black text-sm sm:text-base shadow-lg hover:bg-[#13a04c] hover:-translate-y-0.5 transition-all uppercase tracking-wide mb-3"
         >
           QUERO AGORA

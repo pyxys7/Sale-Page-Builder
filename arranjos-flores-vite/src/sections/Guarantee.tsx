@@ -4,7 +4,7 @@ export function Guarantee() {
   return (
     <section id="garantia" className="py-12 bg-[#F8FAFC]">
       <div className="max-w-2xl mx-auto px-5">
-        <div className="bg-white rounded-[18px] border border-gray-100 shadow-sm p-6">
+        <div data-reveal="card" className="bg-white rounded-[18px] border border-gray-100 shadow-sm p-6">
           <div className="flex flex-col sm:flex-row items-center gap-6">
             <div className="flex-shrink-0">
               <img src="/assets/guarantee-badge.png" alt="Garantia de 7 dias" className="w-28 h-28 object-contain drop-shadow-md" />

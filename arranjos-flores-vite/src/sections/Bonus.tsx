@@ -16,15 +16,15 @@ export function Bonus() {
     <section id="bonus" className="py-12 bg-[#F8FAFC]">
       <div className="max-w-4xl mx-auto px-5">
         <div className="text-center mb-6">
-          <h2 className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight mb-2.5">
+          <h2 data-reveal className="font-montserrat font-black text-2xl sm:text-3xl text-[#132238] uppercase leading-tight mb-2.5">
             LEVE JUNTO:
           </h2>
-          <p className="text-gray-500 text-sm">Cada material ajuda em uma etapa: montagem, precificação, atendimento ou planejamento.</p>
+          <p data-reveal className="text-gray-500 text-sm" style={{ '--reveal-delay': '90ms' } as React.CSSProperties}>Cada material ajuda em uma etapa: montagem, precificação, atendimento ou planejamento.</p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {bonuses.map((bonus, idx) => (
-            <div key={bonus.num} className="bg-white rounded-[18px] flex flex-col overflow-hidden" style={{ border: `2px solid ${borderColors[idx]}` }}>
+            <div key={bonus.num} data-reveal="card" className="bg-white rounded-[18px] flex flex-col overflow-hidden" style={{ border: `2px solid ${borderColors[idx]}` }}>
               <div className="text-white text-center text-xs font-black uppercase py-1.5 tracking-widest" style={{ backgroundColor: borderColors[idx] }}>
                 BÔNUS {bonus.num}
               </div>
