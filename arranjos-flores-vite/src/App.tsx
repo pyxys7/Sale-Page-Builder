@@ -10,19 +10,16 @@ import { Faq } from './sections/Faq';
 import { FinalCta } from './sections/FinalCta';
 import { Footer } from './sections/Footer';
 import { FloatingCta } from './components/FloatingCta';
-import { useMetaPixel } from './hooks/useMetaPixel';
 
 function App() {
-  useMetaPixel();
-
   return (
     <div style={{ minHeight: '100dvh', display: 'flex', flexDirection: 'column', overflowX: 'hidden' }}>
       <main style={{ flex: 1 }}>
         <Hero />
         <Problems />
+        <WhatYouGet />
         <Solution />
         <ProcessSteps />
-        <WhatYouGet />
         <Bonus />
         <Plans />
         <Guarantee />

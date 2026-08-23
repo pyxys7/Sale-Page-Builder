@@ -1,0 +1,61 @@
+Atualizaçoes da Página:
+
+1 - A Headline precisa estar acima do Mockup
+2 - A subheadline precisa estar abaixo.
+3 - Mude a subheadline para essa: Escolha seus modelos, organize os preços e use mensagens prontas para apresentar seus arranjos pelo WhatsApp.
+4 - Mude a Headline para essa:80 modelos para você montar seu catálogo de arranjos
+5 - Diminua mais o texto da Headline, e deixe centralizado também para otimizar a Hero, deixá-la mais compacta para que o usuário ter uma boa primeira impressão da página, e mais organizada.
+
+6 - Deixe a data dinâmica, atualizando de acordo com o data do Dispositivo do Usuário.
+7 - Exclua a Seção atual de ''Veja o que vai receber'' que fique embaixo da seção ''Do modelo ao pedido em 4 etapas'', pois iremos muda-la de lugar, e também refaze-la por completo, a seçao ''veja o que voce vai receber''vai entrar no lugar dessa seçao de ''voce nao precisa inventar um arranjo novo para cada cliente'', nao troque de lugar, essa seçao precisa ser removida, e a que vai entrar no lugar dela vai ser essa do ''veja o que vai receber''
+
+8 - Na seção ''Veja o que vai receber'', mude a Subheadline para: 80 modelos de arranjos + materiais para montar, precificar e vender seus produtos com mais organização, 
+
+9 - altere o mockup da pagina de vendas para esse: https://i.imgur.com/4zRRKCt.png
+
+10 - Atualizaçao da seçao ''veja o que vai receber'' agora ela vai ficar embaixo da seçao ''isso é voce?'' e ela será um carrosell de imagens, que ficará girando em uma direçao fixa e nao vai parar nunca, e nao é responsiva com touch, ou seja nao funcionará touch. Abaixo está o link das imagens do carrosell em ordem:
+
+Imagem 1: https://i.imgur.com/o7sPfQo.jpeg
+Imagem 2: https://i.imgur.com/4BCD4E3.jpeg
+Imagem 3: https://i.imgur.com/VKHsme1.jpeg
+Imagem 4: https://i.imgur.com/DsQa199.jpeg
+Imagem 5: https://i.imgur.com/zrKI6Ne.jpeg
+
+11 - Remova os pixels antigos e scripts de utms.
+12 - Adicione os novos pixels:
+
+novo pixel:
+<script>
+  window.pixelId = "lt_px_7ee77daa9518";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://lowtrack.com.br/pixel.js");
+  document.head.appendChild(a);
+</script>
+
+Atualizaçoes da pagina:
+
+1 - Altere o botao de CTA na Hero, para ''QUERO AGORA'' que direcione a pessoa para a seçao de cards de ofertas.
+
+2 - Arrume o Carrosell, ele precisa andar para apenas uma direçao, sem touch, ele mostra as 5 imagens andando para uma só direçao em um loop infinito.
+
+3 - no Cards de Oferta, a oferta ''Premium de 29,90'' altere os bullets points dela para esses: 
+
+80 modelos de arranjos florais
+Manual de montagem
+Guia Como Lucrar Mais
+Material de precificação
+Pack WhatsApp
+Calendário de datas comerciais
+Guia Comece Aqui
+Acesso pelo Google Drive
+Garantia de 7 dias
+
+4 - no Cards de Oferta, a oferta ''Básica de 10 reais'' coloque como 80 arranjos também, e nos bullet points dela, deixe apenas estes:
+
+Rápido e Prático
+Organizado e Transformador
+80 Arranjos Florais
+
+5 - no Cards de Oferta, a oferta ''Básica de 10 reais'' altere a imagem do mockup dentro dela para essa: https://i.imgur.com/haLM7zX.jpeg

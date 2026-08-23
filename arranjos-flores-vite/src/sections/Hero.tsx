@@ -1,5 +1,4 @@
 import { Check } from 'lucide-react';
-import { CheckoutButton } from '../components/CheckoutButton';
 
 function getTodayDate() {
   const d = new Date();
@@ -25,22 +24,19 @@ export function Hero() {
 
       <div className="max-w-lg mx-auto px-5 pt-8 pb-10 flex flex-col items-center text-center">
 
-        <h1 className="font-montserrat font-black text-3xl sm:text-4xl leading-[1.1] uppercase mb-4">
-          MONTE SEU{' '}
-          <span className="text-[#FFCA3A]">CATÁLOGO DE ARRANJOS</span>
-          , <span className="text-[#FFCA3A]">DEFINA SEUS PREÇOS</span>{' '}
-          E COMECE A{' '}
-          <span className="text-[#FFCA3A]">OFERECER PELO WHATSAPP</span>
+        <h1 className="font-montserrat font-black text-2xl sm:text-3xl leading-[1.1] uppercase mb-3 max-w-md">
+          <span className="text-[#FFCA3A]">80 MODELOS</span> PARA VOCÊ
+          MONTAR SEU CATÁLOGO DE ARRANJOS
         </h1>
 
-        <p className="text-green-200 text-sm sm:text-[15px] leading-relaxed mb-6">
-          Use 80 modelos como base para escolher seus produtos, organizar seus preços e
-          apresentar opções mais claras aos clientes — sem precisar criar tudo do zero.
+        <p className="text-green-200 text-sm sm:text-[15px] leading-relaxed mb-5 max-w-md">
+          Escolha seus modelos, organize os preços e use mensagens prontas para apresentar
+          seus arranjos pelo WhatsApp.
         </p>
 
         <div className="relative w-full max-w-xs mb-6">
           <img
-            src="/assets/mockup-preview.png"
+            src="/assets/mockup-preview-new.png"
             alt="Conteúdo do pacote completo"
             className="w-full rounded-[12px] drop-shadow-[0_20px_40px_rgba(0,0,0,0.5)] object-contain"
           />
@@ -61,11 +57,12 @@ export function Hero() {
           ))}
         </ul>
 
-        <CheckoutButton
-          plan="premium"
-          label="QUERO MONTAR MEU CATÁLOGO AGORA"
+        <button
+          onClick={scrollToPlans}
           className="w-full h-14 bg-[#17B957] text-white rounded-[14px] font-black text-sm sm:text-base shadow-lg hover:bg-[#13a04c] hover:-translate-y-0.5 transition-all uppercase tracking-wide mb-3"
-        />
+        >
+          QUERO AGORA
+        </button>
 
         <p className="text-[#FFCA3A] font-black text-sm uppercase mb-1">
           ACESSO DIGITAL POR R$ 29,90

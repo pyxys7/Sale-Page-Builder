@@ -9,7 +9,7 @@ export function WhatYouGet() {
           VEJA O QUE VAI RECEBER
         </h2>
         <p className="text-gray-500 text-sm leading-relaxed text-center mb-6">
-          Conheça algumas páginas e materiais que estarão disponíveis no seu acesso.
+          80 modelos de arranjos + materiais para montar, precificar e vender seus produtos com mais organização,
         </p>
       </div>
 

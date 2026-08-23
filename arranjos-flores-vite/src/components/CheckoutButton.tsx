@@ -15,15 +15,6 @@ export function CheckoutButton({ plan, label, className = '' }: CheckoutButtonPr
     if (isLoading) return;
     setIsLoading(true);
 
-    if (typeof window !== 'undefined' && window.fbq) {
-      window.fbq('track', 'InitiateCheckout', {
-        content_name: plan === 'premium' ? "80 Arranjos de Flores Premium" : "40 Arranjos de Flores Básico",
-        content_category: "Produto Digital",
-        value: plan === 'premium' ? 29.90 : 10.90,
-        currency: "BRL"
-      });
-    }
-
     const baseUrl = siteConfig.checkoutUrls[plan];
     const url = new URL(baseUrl);
 

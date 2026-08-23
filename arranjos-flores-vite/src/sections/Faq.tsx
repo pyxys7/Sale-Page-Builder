@@ -4,7 +4,7 @@ const faqs = [
   { value: "1", question: "COMO VOU RECEBER OS MATERIAIS?", answer: "Após a confirmação do pagamento, você receberá um e-mail com o link de acesso à pasta do Google Drive contendo todos os arquivos." },
   { value: "2", question: "O PRODUTO É FÍSICO?", answer: "Não. O produto é 100% digital. Você não receberá nada em sua casa, todos os materiais são arquivos digitais em PDF ou planilhas." },
   { value: "3", question: "POSSO ACESSAR PELO CELULAR?", answer: "Sim. Você pode acessar e baixar os materiais pelo celular, tablet ou computador, basta ter acesso à internet." },
-  { value: "4", question: "QUAL É A DIFERENÇA ENTRE OS PLANOS?", answer: "O Catálogo Inicial dá acesso apenas ao primeiro catálogo com 40 modelos. O Kit Completo oferece os 80 modelos mais todos os guias, material de precificação e bônus." },
+  { value: "4", question: "QUAL É A DIFERENÇA ENTRE OS PLANOS?", answer: "Os dois planos oferecem 80 arranjos florais. O Kit Completo inclui também os guias, material de precificação, mensagens para WhatsApp, calendário e garantia de 7 dias." },
   { value: "5", question: "PRECISO TER EXPERIÊNCIA COM FLORES?", answer: "Não é obrigatório. Os materiais foram feitos para serem claros e incluem um manual de montagem para ajudar quem está começando." },
   { value: "6", question: "AS FLORES ESTÃO INCLUÍDAS?", answer: "Não. O pacote inclui somente os arquivos digitais com modelos e instruções. Você precisará comprar suas próprias flores para montar os arranjos." },
   { value: "7", question: "POSSO IMPRIMIR OS MATERIAIS?", answer: "Sim, você pode imprimir os PDFs para uso próprio. Porém, não é permitido revender ou distribuir os arquivos." },
