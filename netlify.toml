@@ -1,0 +1,7 @@
+[build]
+  command = "pnpm --filter @workspace/arranjos-flores... run build"
+  publish = "artifacts/arranjos-flores/dist/public"
+
+[build.environment]
+  PORT = "3000"
+  BASE_PATH = "/"
