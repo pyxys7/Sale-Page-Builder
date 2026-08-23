@@ -33,7 +33,7 @@ export function Plans() {
               <h3 className="font-black text-xl text-[#132238] uppercase text-center mb-1">KIT CATÁLOGO VENDEDOR COMPLETO</h3>
               <p className="text-gray-500 text-xs text-center mb-4">Para quem quer escolher modelos, organizar preços e começar a apresentar seus arranjos pelo WhatsApp.</p>
               <div className="flex justify-center mb-5">
-                <img src="/assets/mockup-preview-new.png" alt="Conteúdo do kit completo" className="w-full max-w-sm rounded-[12px] object-contain drop-shadow-md" loading="lazy" />
+                <img src="/assets/premium-card-new.jpeg" alt="Conteúdo do kit completo" className="w-full max-w-sm rounded-[12px] object-contain drop-shadow-md" loading="lazy" />
               </div>
               <ul className="space-y-2.5 mb-6">
                 {premiumItems.map((item, i) => (
@@ -66,7 +66,7 @@ export function Plans() {
             <h3 className="font-black text-lg text-gray-500 uppercase text-center mb-1">CATÁLOGO INICIAL</h3>
               <p className="text-gray-400 text-xs text-center mb-4">Para quem quer começar com uma seleção prática de arranjos.</p>
             <div className="flex justify-center mb-4">
-               <img src="/assets/basic-mockup-new.jpeg" alt="Catálogo inicial" className="w-full max-w-[260px] rounded-[12px] object-contain drop-shadow-md" loading="lazy" />
+               <img src="/assets/basic-card-new.png" alt="Catálogo inicial" className="w-full max-w-[260px] rounded-[12px] object-contain drop-shadow-md" loading="lazy" />
             </div>
             <div className="text-center mb-4">
               <div className="font-montserrat font-black text-3xl text-gray-600">
